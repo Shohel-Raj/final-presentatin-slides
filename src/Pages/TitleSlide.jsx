@@ -225,7 +225,7 @@ const TitleSlide = () => {
             </div>
             <div className="text-right">
               <p className="font-semibold text-white">Institute</p>
-              <p>CBPI</p>
+              <p>Cox's Bazar Polytechnic Institute</p>
             </div>
           </div>
         </div>
